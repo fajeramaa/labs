@@ -1,0 +1,316 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:2:1-8:12
+INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:2:1-8:12
+INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:2:1-8:12
+INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:2:1-8:12
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/7635811f3ed8f811a044ea175deb4a63/transformed/navigation-common-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b63deabef8b9a046d5141f657fa09776/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/7fd92b59a81b0ef15dc6b9e0b90f4130/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/008471dd02e7605a6230d1a865031a6e/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/0dae83def91d73da36854e318689bdb9/transformed/navigation-compose-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/8b2fe059b2d50c8783a98cc13e8e9919/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/9444d2c678ae88e9d08697c3cf7bcaa4/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aa75196e74b48df5599fa71520624239/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/09cfe01d588cebbd95abd45b7ada8cd4/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a5b3c9ba11072a0c565201068136fdef/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/892300172068eaa7fc3861c8d8076ac3/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/cc6100afbcf555bf27f83bf106a66329/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b54737e6d0a7afdd877c4aba909a26b4/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/2669490aeeeaae937953aef89fc8d236/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/407affaddbc098bfeefc54ac0af33c2d/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/db9f646b799cc6fdf2b0fd69bd193e04/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/292d4affc12aff786a51c5e73121903a/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a9bd9341bd4b7f0d6c6f17cd756e4cbd/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/d589aa2fcf9a8a6ebb4c3b38109d208c/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a768296ed7b54d898102b44f3829f6e7/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b44aad13816d38dbec7f16fc1108ae69/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.10.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e3a7fb5f96c37252eb0e344959db14a0/transformed/activity-1.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c91c2dafdb4351c0babf80fa86294730/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/3dfab048cec1e5e315855f5295b325d7/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/df12efbc0e4f89383416f6ab8705bdce/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/ba0667a4e5216af22c7cb70baae3a3c1/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/31e0645527e65fa87fde4bd079c97e4e/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c030201d850f7644851feb221503b4f6/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/8e37891b6bd1e59357c6484334563a4e/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/d40daabb43ab58e12f52d4ba50c1c8b0/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/1feb0dcb960fb041e79a8c4f32414d3b/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/1fc3014821b5f1bf8818797b0bf2c1cb/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e022e9cf181571201032087a19f12ecc/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/d982584d74d84e04b6f781706b274687/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/373193f81cd30901ada279b4b9c360a4/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/0ca714bca598348ae88a14e347b3b74c/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c3561cbb62f4ee880f72f825e189660d/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b49175762c3e77a9d0edd513f6d31341/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.10.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/65c29a37debb81f4c3d0405a4db28bf9/transformed/activity-ktx-1.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/3fb0b1d9950734895e1a80d89049252f/transformed/activity-compose-1.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/8371241c0f5d446274ea53284120f51f/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/43171eb84cff070a3035d564ad905f3d/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/260cb3cd92df8a15abd24520e5594d9c/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/10ef507c0cb9c5e09feaa8fffcc24e50/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/67b4f300ca0b5d96606b073a33593cd2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/81a47e806971aa314db414ee3a57f414/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/63eeef55aedf565e68f5026370db0d27/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/86bbd7e66f86fa3a4d4755af3642dbeb/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:3:3-7:17
+INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:3:3-7:17
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a768296ed7b54d898102b44f3829f6e7/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a768296ed7b54d898102b44f3829f6e7/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e022e9cf181571201032087a19f12ecc/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e022e9cf181571201032087a19f12ecc/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/67b4f300ca0b5d96606b073a33593cd2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/67b4f300ca0b5d96606b073a33593cd2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/63eeef55aedf565e68f5026370db0d27/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/63eeef55aedf565e68f5026370db0d27/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:3:73-99
+	android:label
+		ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:3:43-72
+	android:allowBackup
+		ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:3:16-42
+	android:theme
+		ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:3:100-163
+activity#sa.edu.iau.cshj.lab05.MainActivity
+ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:4:5-6:16
+	android:exported
+		ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:4:44-67
+	android:name
+		ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:4:15-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:5:7-148
+action#android.intent.action.MAIN
+ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:5:22-73
+	android:name
+		ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:5:30-71
+category#android.intent.category.LAUNCHER
+ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:5:73-132
+	android:name
+		ADDED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml:5:83-130
+uses-sdk
+INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml
+INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/7635811f3ed8f811a044ea175deb4a63/transformed/navigation-common-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/7635811f3ed8f811a044ea175deb4a63/transformed/navigation-common-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b63deabef8b9a046d5141f657fa09776/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b63deabef8b9a046d5141f657fa09776/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/7fd92b59a81b0ef15dc6b9e0b90f4130/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/7fd92b59a81b0ef15dc6b9e0b90f4130/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/008471dd02e7605a6230d1a865031a6e/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/008471dd02e7605a6230d1a865031a6e/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/0dae83def91d73da36854e318689bdb9/transformed/navigation-compose-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/0dae83def91d73da36854e318689bdb9/transformed/navigation-compose-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/8b2fe059b2d50c8783a98cc13e8e9919/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/8b2fe059b2d50c8783a98cc13e8e9919/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/9444d2c678ae88e9d08697c3cf7bcaa4/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/9444d2c678ae88e9d08697c3cf7bcaa4/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aa75196e74b48df5599fa71520624239/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aa75196e74b48df5599fa71520624239/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/09cfe01d588cebbd95abd45b7ada8cd4/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/09cfe01d588cebbd95abd45b7ada8cd4/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a5b3c9ba11072a0c565201068136fdef/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a5b3c9ba11072a0c565201068136fdef/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/892300172068eaa7fc3861c8d8076ac3/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/892300172068eaa7fc3861c8d8076ac3/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/cc6100afbcf555bf27f83bf106a66329/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/cc6100afbcf555bf27f83bf106a66329/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b54737e6d0a7afdd877c4aba909a26b4/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b54737e6d0a7afdd877c4aba909a26b4/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/2669490aeeeaae937953aef89fc8d236/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/2669490aeeeaae937953aef89fc8d236/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/407affaddbc098bfeefc54ac0af33c2d/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/407affaddbc098bfeefc54ac0af33c2d/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/db9f646b799cc6fdf2b0fd69bd193e04/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/db9f646b799cc6fdf2b0fd69bd193e04/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/292d4affc12aff786a51c5e73121903a/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/292d4affc12aff786a51c5e73121903a/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a9bd9341bd4b7f0d6c6f17cd756e4cbd/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a9bd9341bd4b7f0d6c6f17cd756e4cbd/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/d589aa2fcf9a8a6ebb4c3b38109d208c/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/d589aa2fcf9a8a6ebb4c3b38109d208c/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a768296ed7b54d898102b44f3829f6e7/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a768296ed7b54d898102b44f3829f6e7/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b44aad13816d38dbec7f16fc1108ae69/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b44aad13816d38dbec7f16fc1108ae69/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.10.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e3a7fb5f96c37252eb0e344959db14a0/transformed/activity-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e3a7fb5f96c37252eb0e344959db14a0/transformed/activity-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c91c2dafdb4351c0babf80fa86294730/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c91c2dafdb4351c0babf80fa86294730/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/3dfab048cec1e5e315855f5295b325d7/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/3dfab048cec1e5e315855f5295b325d7/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/df12efbc0e4f89383416f6ab8705bdce/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/df12efbc0e4f89383416f6ab8705bdce/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/ba0667a4e5216af22c7cb70baae3a3c1/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/ba0667a4e5216af22c7cb70baae3a3c1/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/31e0645527e65fa87fde4bd079c97e4e/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/31e0645527e65fa87fde4bd079c97e4e/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c030201d850f7644851feb221503b4f6/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c030201d850f7644851feb221503b4f6/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/8e37891b6bd1e59357c6484334563a4e/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/8e37891b6bd1e59357c6484334563a4e/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/d40daabb43ab58e12f52d4ba50c1c8b0/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/d40daabb43ab58e12f52d4ba50c1c8b0/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/1feb0dcb960fb041e79a8c4f32414d3b/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/1feb0dcb960fb041e79a8c4f32414d3b/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/1fc3014821b5f1bf8818797b0bf2c1cb/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/1fc3014821b5f1bf8818797b0bf2c1cb/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e022e9cf181571201032087a19f12ecc/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e022e9cf181571201032087a19f12ecc/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/d982584d74d84e04b6f781706b274687/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/d982584d74d84e04b6f781706b274687/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/373193f81cd30901ada279b4b9c360a4/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/373193f81cd30901ada279b4b9c360a4/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/0ca714bca598348ae88a14e347b3b74c/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/0ca714bca598348ae88a14e347b3b74c/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c3561cbb62f4ee880f72f825e189660d/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c3561cbb62f4ee880f72f825e189660d/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b49175762c3e77a9d0edd513f6d31341/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b49175762c3e77a9d0edd513f6d31341/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/65c29a37debb81f4c3d0405a4db28bf9/transformed/activity-ktx-1.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/65c29a37debb81f4c3d0405a4db28bf9/transformed/activity-ktx-1.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/3fb0b1d9950734895e1a80d89049252f/transformed/activity-compose-1.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/3fb0b1d9950734895e1a80d89049252f/transformed/activity-compose-1.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/8371241c0f5d446274ea53284120f51f/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/8371241c0f5d446274ea53284120f51f/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/43171eb84cff070a3035d564ad905f3d/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/43171eb84cff070a3035d564ad905f3d/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/260cb3cd92df8a15abd24520e5594d9c/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/260cb3cd92df8a15abd24520e5594d9c/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/10ef507c0cb9c5e09feaa8fffcc24e50/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/10ef507c0cb9c5e09feaa8fffcc24e50/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/67b4f300ca0b5d96606b073a33593cd2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/67b4f300ca0b5d96606b073a33593cd2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/81a47e806971aa314db414ee3a57f414/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/81a47e806971aa314db414ee3a57f414/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/63eeef55aedf565e68f5026370db0d27/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/63eeef55aedf565e68f5026370db0d27/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/86bbd7e66f86fa3a4d4755af3642dbeb/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/86bbd7e66f86fa3a4d4755af3642dbeb/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/fajeralmusabbeh/Downloads/CSC402_Lab5_Solution/Lab05Courses/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a768296ed7b54d898102b44f3829f6e7/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a768296ed7b54d898102b44f3829f6e7/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/a768296ed7b54d898102b44f3829f6e7/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e022e9cf181571201032087a19f12ecc/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e022e9cf181571201032087a19f12ecc/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/67b4f300ca0b5d96606b073a33593cd2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/67b4f300ca0b5d96606b073a33593cd2/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/c99dda95ca55c766c635116683d4f031/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#sa.edu.iau.cshj.lab05.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#sa.edu.iau.cshj.lab05.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/aad070505c99250568f6f92e7d424623/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e022e9cf181571201032087a19f12ecc/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e022e9cf181571201032087a19f12ecc/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/e022e9cf181571201032087a19f12ecc/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/fajeralmusabbeh/.gradle/caches/9.3.0/transforms/b8764058b2d368906efed25b9f9b6599/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
